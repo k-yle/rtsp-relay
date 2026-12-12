@@ -130,7 +130,7 @@ module.exports = (app, server) => {
   const wsServer = wsInstance.getWss();
 
   /**
-   * This map stores all the streams in existance, keyed by the URL.
+   * This map stores all the streams in existence, keyed by the URL.
    * This means we only ever create one InboundStream per URL.
    * @type {{ [url: string]: InboundStreamWrapper }}
    */
